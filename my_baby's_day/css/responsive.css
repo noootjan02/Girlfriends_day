@@ -1,0 +1,434 @@
+/* ===========================
+   TABLETS
+=========================== */
+
+
+@media (max-width:1024px) {
+
+
+    section {
+
+        padding:70px 6%;
+
+    }
+
+
+
+    .hero h1 {
+
+
+        font-size:55px;
+
+
+    }
+
+
+
+    .hero h2 {
+
+
+        font-size:35px;
+
+
+    }
+
+
+
+
+    .gallery-container {
+
+
+        grid-template-columns:
+
+        repeat(2,1fr);
+
+
+    }
+
+
+
+
+
+    .reason-container {
+
+
+        grid-template-columns:
+
+        repeat(2,1fr);
+
+
+    }
+
+
+
+
+
+    .timer {
+
+
+        flex-wrap:wrap;
+
+
+        justify-content:center;
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+/* ===========================
+   MOBILE PHONES
+=========================== */
+
+
+@media (max-width:600px) {
+
+
+    section {
+
+
+        padding:
+
+        60px 5%;
+
+
+    }
+
+
+
+
+
+    /* HERO */
+
+
+    .hero h1 {
+
+
+        font-size:38px;
+
+
+    }
+
+
+
+    .hero h2 {
+
+
+        font-size:28px;
+
+
+    }
+
+
+
+    .hero p {
+
+
+        font-size:16px;
+
+
+    }
+
+
+
+
+
+    .hero-flower {
+
+
+        width:220px;
+
+
+    }
+
+
+
+
+
+
+
+    /* BUTTON */
+
+
+    .btn {
+
+
+        font-size:16px;
+
+
+        padding:
+
+        12px 30px;
+
+
+    }
+
+
+
+
+
+
+
+
+    /* MESSAGE */
+
+
+    .message-box {
+
+
+        padding:25px;
+
+
+    }
+
+
+
+    .message h2 {
+
+
+        font-size:32px;
+
+
+    }
+
+
+
+    .message p {
+
+
+        font-size:15px;
+
+
+    }
+
+
+
+
+
+
+
+
+    /* GALLERY */
+
+
+    .gallery-container {
+
+
+        grid-template-columns:
+
+        1fr;
+
+
+    }
+
+
+
+    .gallery-container img {
+
+
+        height:280px;
+
+
+    }
+
+
+
+
+
+
+
+
+    /* REASONS */
+
+
+    .reason-container {
+
+
+        grid-template-columns:
+
+        1fr;
+
+
+    }
+
+
+
+
+    .card {
+
+
+        padding:25px;
+
+
+    }
+
+
+
+
+
+
+
+
+    /* PEONY */
+
+
+    .peony-section img {
+
+
+        width:220px;
+
+
+    }
+
+
+
+
+
+
+
+
+    /* COUNTDOWN */
+
+
+    .timer {
+
+
+        gap:12px;
+
+
+    }
+
+
+
+    .time-box {
+
+
+        width:75px;
+
+
+        padding:15px;
+
+
+    }
+
+
+
+
+    .time-box span {
+
+
+        font-size:28px;
+
+
+    }
+
+
+
+
+
+
+
+
+    /* MUSIC */
+
+
+    .music-player {
+
+
+        width:100%;
+
+
+        padding:25px;
+
+
+    }
+
+
+
+
+
+
+
+
+    /* POPUP */
+
+
+    .popup {
+
+
+        width:85%;
+
+
+        padding:30px;
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+/* ===========================
+   VERY SMALL PHONES
+=========================== */
+
+
+@media (max-width:380px) {
+
+
+    .hero h1 {
+
+
+        font-size:32px;
+
+
+    }
+
+
+
+    .hero h2 {
+
+
+        font-size:24px;
+
+
+    }
+
+
+
+    .time-box {
+
+
+        width:65px;
+
+
+    }
+
+
+
+    .time-box span {
+
+
+        font-size:22px;
+
+
+    }
+
+
+}

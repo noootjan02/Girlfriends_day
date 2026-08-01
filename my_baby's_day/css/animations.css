@@ -1,0 +1,475 @@
+/* ===========================
+   FADE UP HERO ANIMATION
+=========================== */
+
+
+.hero-content {
+
+    animation:
+    fadeUp 1.8s ease;
+
+}
+
+
+
+@keyframes fadeUp {
+
+
+    from {
+
+        opacity:0;
+
+        transform:
+        translateY(50px);
+
+    }
+
+
+    to {
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   PEONY BLOOM EFFECT
+=========================== */
+
+
+.bloom {
+
+
+    animation:
+    bloom 3s ease-in-out infinite;
+
+
+}
+
+
+
+@keyframes bloom {
+
+
+    0% {
+
+
+        transform:
+        scale(1);
+
+
+    }
+
+
+    50% {
+
+
+        transform:
+        scale(1.08);
+
+
+    }
+
+
+    100% {
+
+
+        transform:
+        scale(1);
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   FALLING PETALS
+=========================== */
+
+
+.petal {
+
+
+    position:fixed;
+
+
+    top:-50px;
+
+
+    width:40px;
+
+
+    height:40px;
+
+
+    background-size:contain;
+
+
+    background-repeat:no-repeat;
+
+
+    pointer-events:none;
+
+
+    z-index:1000;
+
+
+    animation:
+    fall linear infinite;
+
+
+}
+
+
+
+
+
+@keyframes fall {
+
+
+    0% {
+
+
+        transform:
+
+        translateY(-10vh)
+
+        rotate(0deg);
+
+
+        opacity:1;
+
+
+    }
+
+
+
+    100% {
+
+
+        transform:
+
+        translateY(110vh)
+
+        rotate(360deg);
+
+
+        opacity:0;
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   PETAL TYPES
+=========================== */
+
+
+.petal.one {
+
+
+    background-image:
+
+    url("../img/peonies/petal 1.webp");
+
+
+}
+
+
+
+.petal.two {
+
+
+    background-image:
+
+    url("../img/peonies/petal2.webp");
+
+
+}
+
+
+
+
+
+
+
+
+/* ===========================
+   FLOATING HEARTS
+=========================== */
+
+
+.heart {
+
+
+    position:fixed;
+
+
+    bottom:-50px;
+
+
+    color:#e89aaa;
+
+
+    font-size:25px;
+
+
+    z-index:999;
+
+
+    animation:
+
+    heartFloat 5s linear forwards;
+
+
+}
+
+
+
+
+@keyframes heartFloat {
+
+
+    0% {
+
+
+        transform:
+
+        translateY(0)
+
+        scale(1);
+
+
+        opacity:1;
+
+
+    }
+
+
+
+    100% {
+
+
+        transform:
+
+        translateY(-120vh)
+
+        scale(1.5);
+
+
+        opacity:0;
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   SPARKLES
+=========================== */
+
+
+.sparkle {
+
+
+    position:absolute;
+
+
+    width:10px;
+
+
+    height:10px;
+
+
+    background:white;
+
+
+    border-radius:50%;
+
+
+    animation:
+
+    sparkleAnimation 2s infinite;
+
+
+}
+
+
+
+
+@keyframes sparkleAnimation {
+
+
+    0% {
+
+
+        opacity:0;
+
+
+        transform:scale(0);
+
+
+    }
+
+
+
+    50% {
+
+
+        opacity:1;
+
+
+        transform:scale(1);
+
+
+    }
+
+
+
+    100% {
+
+
+        opacity:0;
+
+
+        transform:scale(0);
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   SCROLL REVEAL
+=========================== */
+
+
+.reveal {
+
+
+    opacity:0;
+
+
+    transform:
+
+    translateY(60px);
+
+
+    transition:
+
+    all 1s ease;
+
+
+}
+
+
+
+
+.reveal.show {
+
+
+    opacity:1;
+
+
+    transform:
+
+    translateY(0);
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   IMAGE APPEAR
+=========================== */
+
+
+.gallery-container img {
+
+
+    animation:
+
+    imageAppear 1.2s ease;
+
+
+}
+
+
+
+
+@keyframes imageAppear {
+
+
+    from {
+
+
+        opacity:0;
+
+
+        transform:
+        scale(.9);
+
+
+    }
+
+
+
+    to {
+
+
+        opacity:1;
+
+
+        transform:
+        scale(1);
+
+
+    }
+
+
+}
